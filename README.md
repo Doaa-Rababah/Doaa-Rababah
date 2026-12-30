@@ -1,22 +1,77 @@
-Hi, I’m Doaa Rababah 👋
+# Hi, I'm Doaa Rababah 👋
 
-Communications and Software Engineering Graduate from Al-Balqa Applied University.
+### Communications and Software Engineering Graduate | Junior .NET Full Stack Developer
 
-I’m a Junior .NET Full Stack Developer interested in building web applications and developing practical software solutions.
+I'm a recent graduate from Al-Balqa Applied University – Al-Huson University College.
 
-💻 Technical Skills
+Interested in building web applications and developing practical software solutions using ASP.NET Core and Angular. Always learning and improving my technical skills.
 
-* Backend: C#, ASP.NET Core Web API, Entity Framework Core
-* Frontend: HTML, CSS, JavaScript, Angular
-* Database: SQL Server
-* Tools: Git, GitHub, Visual Studio, VS Code, Postman
+---
 
-🚀 Featured Projects
+## 🛠️ Technologies & Tools
 
-* Training Center Management System: ASP.NET Core Web API and Angular.
-* Arabic Sign Language Translation: Computer Vision and Deep Learning.
+### 💻 Backend Development
 
-📫 Connect With Me
+![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![Entity Framework Core](https://img.shields.io/badge/Entity_Framework_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_APIs-0086B3?style=for-the-badge)
 
-* LinkedIn: https://linkedin.com/in/doaa-rababah
-* GitHub: https://github.com/Doaa-Rababah
+### 🎨 Frontend Development
+
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+
+### 🗄️ Database
+
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+
+### 🔧 Tools
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+
+---
+
+## 🚀 Featured Projects
+
+### Training Center Management System
+
+A web-based management system built with ASP.NET Core Web API and Angular.
+
+- Backend: [Training Center API](https://github.com/Doaa-Rababah/training-center-api)
+- Frontend: [Training Center Web](https://github.com/Doaa-Rababah/training-center-web)
+
+### Arabic Sign Language Translation
+
+A graduation project using Computer Vision and Deep Learning to translate Arabic Sign Language into text and speech.
+
+---
+
+## 🎓 Education
+
+**B.Sc. in Communications and Software Engineering**
+
+Al-Balqa Applied University – Al-Huson University College
+
+---
+
+## 📡 Training Experience
+
+**Orange Jordan – Telecommunications & Fiber Optics Training**
+
+Practical training in telecommunications, FTTH infrastructure, fiber optic networks, and network components.
+
+---
+
+## 📫 Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/doaa-rababah)
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Doaa-Rababah)
